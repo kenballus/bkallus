@@ -28,7 +28,8 @@ alias ip='ip -h -c=always' # Not compatible with busybox
 alias objdump='objdump --reloc --file-offsets --visualize-jumps=extended-color --disassembler-color=extended --disassembler-options=intel'
 alias ssh='TERM=xterm-256color ssh'
 alias nmcli='nmcli --pretty'
-alias rg='rg --no-ignore'
+alias rg='rg --no-ignore --hidden'
+alias fd='fd --no-ignore --hidden'
 alias less='less -R'
 
 alias vim='nvim'
